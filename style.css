@@ -1,0 +1,365 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+  font-family:'Press Start 2P', cursive;
+
+  /* BACKGROUND IMAGE */
+  background-image:url("assets/bg.png");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+
+
+
+/* MAIN */
+.game-container{
+  position:relative;
+  z-index:2;
+
+  width:900px;
+  padding:30px;
+
+  /* GLASS PURPLE */
+  background:rgba(120, 0, 255, 0.18);
+
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+
+  border:2px solid rgba(255,255,255,0.18);
+
+  border-radius:28px;
+
+  /* NEON GLOW */
+  box-shadow:
+    0 0 10px rgba(200, 80, 255, 0.9),
+    0 0 25px rgba(180, 0, 255, 0.8),
+    0 0 50px rgba(140, 0, 255, 0.7),
+    inset 0 0 18px rgba(255,255,255,0.08);
+
+  text-align:center;
+
+  overflow:hidden;
+
+  image-rendering:pixelated;
+}
+
+/* TOP LIGHT EFFECT */
+
+.game-container::before{
+  content:"";
+
+  position:absolute;
+  top:0;
+  left:0;
+
+  width:100%;
+  height:35%;
+
+  background:
+  linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.15),
+    transparent
+  );
+
+  border-radius:24px 24px 0 0;
+
+  pointer-events:none;
+}
+
+/* OUTER NEON EDGE */
+
+.game-container::after{
+  content:"";
+
+  position:absolute;
+  inset:-4px;
+
+  border-radius:10px;
+  border:20px solid rgba(255,0,255,0.5);
+
+  filter:blur(10px);
+
+  z-index:-1;
+}
+/* LOGO */
+
+.logo{
+  width:280px;
+  image-rendering:pixelated;
+  margin-bottom:20px;
+}
+
+/* TITLE */
+
+.title{
+  font-size:18px;
+  color:#8a1c1c;
+  margin-bottom:35px;
+  line-height:1.6;
+}
+
+/* SCOREBOARD */
+
+.scoreboard{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  margin-bottom:35px;
+}
+
+.player-card{
+  position:relative;
+  z-index:2;
+
+  width:px;
+  padding:30px;
+
+  /* GLASS PURPLE */
+  background:rgba(247, 0, 255, 0.199);
+
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+
+  border:2px solid rgba(255,255,255,0.18);
+
+  border-radius:28px;
+
+  /* NEON GLOW */
+  box-shadow:
+    0 0 10px rgba(200, 80, 255, 0.9),
+    0 0 25px rgba(180, 0, 255, 0.8),
+    0 0 50px rgba(140, 0, 255, 0.7),
+    inset 0 0 18px rgba(255,255,255,0.08);
+
+  text-align:center;
+
+  overflow:hidden;
+
+  image-rendering:pixelated;
+}
+
+.player-img{
+  width:210px;
+  margin-bottom:14px;
+  image-rendering:pixelated;
+}
+
+.player-card p{
+  font-size:25px;
+  margin-bottom:20px;
+}
+
+.player-card span{
+  font-size:34px;
+  color:#d12a2a;
+}
+
+.vs-box{
+  font-size:120px;
+  color:rgba(228, 52, 234, 0.586);
+  border: #000;
+
+}
+
+/* BOARD */
+
+.board{
+  width:540px;
+  margin:auto;
+
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:10px;
+
+  margin-bottom:35px;
+}
+
+.cell{
+  width:170px;
+  height:170px;
+
+
+
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+   /* GLASS PURPLE */
+  background:rgba(247, 0, 255, 0.199);
+
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+
+  border:2px solid rgba(255,255,255,0.18);
+
+  border-radius:28px;
+
+  /* NEON GLOW */
+  box-shadow:
+    0 0 10px rgba(200, 80, 255, 0.9),
+    0 0 25px rgba(180, 0, 255, 0.8),
+    0 0 50px rgba(140, 0, 255, 0.7),
+    inset 0 0 18px rgba(255,255,255,0.08);
+
+  text-align:center;
+
+  overflow:hidden;
+
+  image-rendering:pixelated;
+
+  
+
+  /* transition:0.2s; */
+}
+
+.cell:hover{
+  transform:translateY(-4px);
+}
+
+.cell img{
+  width:160px;
+  image-rendering:pixelated;
+}
+
+/* BUTTONS */
+
+.controls{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+
+  margin-bottom:25px;
+}
+
+.pixel-btn{
+  font-family:'Press Start 2P', cursive;
+  font-size:20px;
+
+  padding:18px 24px;
+
+  border:none;
+  cursor:pointer;
+  color:#000;
+
+   /* GLASS PURPLE */
+  background:rgba(174, 0, 255, 0.36);
+
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+
+  border:2px solid rgba(255,255,255,0.18);
+
+  border-radius:28px;
+
+  /* NEON GLOW */
+  box-shadow:
+    0 0 10px rgba(241, 211, 255, 0.9),
+    0 0 25px rgba(230, 226, 232, 0.8),
+    0 0 50px rgba(254, 254, 254, 0.7),
+    inset 0 0 18px rgba(255,255,255,0.08);
+
+  text-align:center;
+
+  overflow:hidden;
+
+  image-rendering:pixelated;
+
+
+  /* transition:0.15s; */
+}
+
+.pixel-btn:hover{
+  transform:translateY(-9px);
+}
+
+.pixel-btn:active{
+  transform:translateY(9px);
+
+  box-shadow:
+  0 3px 0 #c28d00;
+}
+
+/* INFO */
+
+.info-box{
+  padding:18px;
+
+
+  font-size:25px;
+  line-height:1.6;
+
+   /* GLASS PURPLE */
+  background:rgba(244, 78, 208, 0.249);
+
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+
+  border:2px solid rgba(255,255,255,0.18);
+
+  border-radius:28px;
+
+  /* NEON GLOW */
+  box-shadow:
+    0 0 10px rgba(200, 80, 255, 0.9),
+    0 0 25px rgba(180, 0, 255, 0.8),
+    0 0 50px rgba(140, 0, 255, 0.7),
+    inset 0 0 18px rgba(255,255,255,0.08);
+
+  text-align:center;
+
+  overflow:hidden;
+
+  image-rendering:pixelated;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px){
+
+  .game-container{
+    width:95%;
+    padding:20px;
+  }
+
+  .scoreboard{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .board{
+    width:100%;
+    max-width:360px;
+    gap:8px;
+  }
+
+  .cell{
+    width:110px;
+    height:110px;
+  }
+
+  .cell img{
+    width:60px;
+  }
+
+  .title{
+    font-size:13px;
+  }
+
+  .player-card{
+    width:100%;
+  }
+
+}

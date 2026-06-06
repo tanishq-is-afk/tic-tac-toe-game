@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>One Piece Tic Tac Toe</title>
+
+  <!-- Pixel Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ocean"></div>
+
+  <main class="game-container">
+
+    <!-- TITLE -->
+    <!-- <img
+      src="assets/logo.png"
+      alt="One Piece Logo"
+      class="logo"
+    > -->
+
+    <h1 class="title">
+      TIC TAC TOE
+    </h1>
+
+    <!-- SCOREBOARD -->
+    <section class="scoreboard">
+
+      <div class="player-card" id="luffy-score">
+        <img
+          src="assets/luffy-token.png"
+          class="player-img"
+          alt="Luffy"
+        >
+
+        <p>LUFFY</p>
+        <span>0</span>
+      </div>
+
+      <div class="vs-box">
+        VS
+      </div>
+
+      <div class="player-card" id="usopp-score">
+        <img
+          src="assets/usopp-token.png"
+          class="player-img"
+          alt="Usopp"
+        >
+
+        <p>USOPP</p>
+        <span>0</span>
+      </div>
+
+    </section>
+
+    <!-- BOARD -->
+    <section class="board">
+
+      <div class="cell">
+        <img src="assets/luffy-token.png" >
+      </div>
+
+      <div class="cell">
+        <img src="assets/usopp-token.png" >
+      </div>
+
+      <div class="cell">
+         <img src="" >
+      </div>
+
+      <div class="cell">
+        <img src="" >
+      </div>
+
+      <div class="cell">
+        <img src="assets/luffy-token.png" >
+      </div>
+
+      <div class="cell">
+        <img src="" >
+      </div>
+
+      <div class="cell">
+        <img src="assets/usopp-token.png" >
+      </div>
+
+      <div class="cell">
+        <img src="" >
+      </div>
+
+      <div class="cell">
+        <img src="assets/luffy-token.png">
+      </div>
+
+    </section>
+
+    <!-- BUTTONS -->
+    <section class="controls">
+
+      <button class="pixel-btn" id="start-btn">
+        NEXT
+      </button>
+
+      <button class="pixel-btn" id="reset-btn"> 
+        REPLAY
+      </button>
+
+    </section>
+
+    <!-- INFO -->
+    <div class="info-box">
+      PIRATE BATTLE ON THE GRAND LINE
+    </div>
+
+  </main>
+<script src="script.js"></script>
+</body>
+</html>
